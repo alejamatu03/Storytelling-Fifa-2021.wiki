@@ -39,8 +39,13 @@ La visualización de los datos se puede revisar directamente en Google DataStudi
 
 
 ## Presupuesto
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-![Presupuesto]()
+A continuación, se presenta el presupuesto detallado, donde se encuentran todos los conceptos relacionados con el proyecto, el valor unitario y las horas presupuestadas para el desarrollo de este y los gastos adicionales en los que se incurren. En la tabla adjunta se puede encontrar el detalle.
+
+![Presupuesto](https://github.com/alejamatu03/Storytelling-Fifa-2021/blob/main/Presupesto.png)
+
+El presupuesto se presenta en dólares, ya que tenemos un alcance nacional (Colombia) e internación. Para los proyectos nacionales se realiza la conversión a pesos con la TRM del día en el cual se firme el contrato.
+
+Nota: Dentro del presupuesto propuestos se encuentran incluidos el 12% que corresponde a la contingencia.
 
 ## Autores and reconocimientos
 
