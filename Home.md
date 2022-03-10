@@ -41,7 +41,7 @@ La visualización de los datos se puede revisar directamente en Google DataStudi
 ## Presupuesto
 A continuación, se presenta el presupuesto detallado, donde se encuentran todos los conceptos relacionados con el proyecto, el valor unitario y las horas presupuestadas para el desarrollo de este y los gastos adicionales en los que se incurren. En la tabla adjunta se puede encontrar el detalle.
 
-![Presupuesto](https://github.com/alejamatu03/Storytelling-Fifa-2021/blob/main/Presupesto.png)
+![Presupuesto](https://github.com/alejamatu03/Storytelling-Fifa-2021/blob/main/Presupuesto%20-%20Entrega%202.png)
 
 El presupuesto se presenta en dólares, ya que tenemos un alcance nacional (Colombia) e internación. Para los proyectos nacionales se realiza la conversión a pesos con la TRM del día en el cual se firme el contrato.
 
